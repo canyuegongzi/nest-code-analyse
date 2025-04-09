@@ -14,6 +14,8 @@
   "license": "MIT",
   "author": "Kamil Mysliwiec",
   "scripts": {
+    "start:dev": "nodemon",
+    "start:debug": "nodemon --config nodemon-debug.json",
     "build": "tsc -b -v packages",
     "postbuild": "npm run move:node_modules",
     "build:dev": "tsc -b -v packages --watch",
